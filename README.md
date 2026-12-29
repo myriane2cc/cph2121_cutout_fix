@@ -1,6 +1,11 @@
-## v26.1
-- Cutout updated: centre 87,72, size 348x85
-- Move status bar content down, level with the camera
+# CPH2121 display cutout fix
 
-## v26.0
-- Display cutout overlay
+Magisk module for the Oppo A93 (CPH2121) on a GSI.
+Status: experimental.
+
+## Install
+Flash the zip from Releases in Magisk, reboot.
+
+## Layout
+- `module/`: contents of the flashable zip
+- `overlay_src/`: sources of the cutout and status bar overlays

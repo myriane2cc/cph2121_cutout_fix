@@ -1,3 +1,6 @@
+## v26.3
+- Reserve the cutout area from the screen edge, so lock screen text clears the camera
+
 ## v26.2
 - Cutout resized: centre 131,72, size 261x85
 

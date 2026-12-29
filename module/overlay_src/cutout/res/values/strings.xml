@@ -1,4 +1,4 @@
 <resources>
   <string name="config_mainBuiltInDisplayCutout" translatable="false">"M -497.0,29.5 h 176.0 a 42.5,42.5 0 0 1 42.5,42.5 v 0.0 a 42.5,42.5 0 0 1 -42.5,42.5 h -176.0 a 42.5,42.5 0 0 1 -42.5,-42.5 v -0.0 a 42.5,42.5 0 0 1 42.5,-42.5 Z"</string>
-  <string name="config_mainBuiltInDisplayCutoutRectApproximation" translatable="false">"M -497.0,29.5 h 176.0 a 42.5,42.5 0 0 1 42.5,42.5 v 0.0 a 42.5,42.5 0 0 1 -42.5,42.5 h -176.0 a 42.5,42.5 0 0 1 -42.5,-42.5 v -0.0 a 42.5,42.5 0 0 1 42.5,-42.5 Z"</string>
+  <string name="config_mainBuiltInDisplayCutoutRectApproximation" translatable="false">"M -540,0 h 261 v 115 h -261 Z"</string>
 </resources>

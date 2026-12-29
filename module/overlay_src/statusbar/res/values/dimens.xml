@@ -1,0 +1,5 @@
+<resources>
+  <dimen name="status_bar_height">144px</dimen>
+  <dimen name="status_bar_height_default">144px</dimen>
+  <dimen name="status_bar_height_portrait">144px</dimen>
+</resources>
